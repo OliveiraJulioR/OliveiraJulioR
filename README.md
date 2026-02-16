@@ -10,7 +10,7 @@ Sou um desenvolvedor apaixonado por construir soluções escaláveis e eficiente
 
 - 🏢 Atualmente atuando como **Tech Lead**, gerenciando times e arquitetura de software.
 - 🛠️ Especialista em **PHP (Yii)**, **Go** e ecossistemas SQL/Redis.
-- 📱 Expandindo horizontes no desenvolvimento mobile com **React Native** e **Expo**.
+- 📱 Expandindo horizontes no desenvolvimento mobile com **React Native** e **Flutter**.
 - 📍 Baseado em João Pessoa, PB.
 
 ---
@@ -34,16 +34,6 @@ Sou um desenvolvedor apaixonado por construir soluções escaláveis e eficiente
 
 ---
 
-## 📊 Estatísticas do GitHub
-
-<p align="left">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=OliveiraJulioR&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true" />
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=OliveiraJulioR&layout=compact&langs_count=7&theme=tokyonight" />
-</p>
-
----
-
 ## 📫 Vamos nos conectar?
 
-[![LinkedIn](https://img.shields.io/badge/linkedin-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white)](LINK_DO_SEU_LINKEDIN)
-[![E-mail](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:seuemail@exemplo.com)
+[![E-mail](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:jraphaeloliveira14@gmail.com)
